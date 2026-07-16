@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arikrishnan R — AI & Software Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Arikrishnan R — AI & Data Science undergraduate, Full-Stack Developer, and builder of intelligent software systems." />
+  <meta name="keywords" content="Arikrishnan, AI Engineer, Software Developer, Portfolio, Python, Flask, Machine Learning" />
+  <meta name="author" content="Arikrishnan R" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- ═══════════════════════ CANVAS FOR NEURAL NETWORK ═══════════════════════ -->
+  <canvas id="neural-canvas"></canvas>
+
+  <!-- ═══════════════════════ NAVIGATION ═══════════════════════ -->
+  <nav id="main-nav">
+    <a href="#hero" class="nav-logo" aria-label="Home">
+      <svg class="logo-laptop" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="url(#logoGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6c5ce7"/><stop offset="100%" stop-color="#00cec9"/></linearGradient></defs><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="2" y1="20" x2="22" y2="20"/></svg>
+      <span class="logo-name">Arikrishnan</span>
+    </a>
+    <div class="nav-links">
+      <a href="#about" class="nav-link" data-index="0">About</a>
+      <a href="#skills" class="nav-link" data-index="1">Skills</a>
+      <a href="#projects" class="nav-link" data-index="2">Projects</a>
+      <a href="#experience" class="nav-link" data-index="3">Experience</a>
+      <a href="#contact" class="nav-link" data-index="4">Contact</a>
+    </div>
+    <button id="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div id="mobile-nav" class="mobile-nav">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#experience" class="mobile-link">Experience</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- ═══════════════════════ HERO SECTION ═══════════════════════ -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Available for opportunities</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-greeting">Hello, I'm</span>
+        <span class="hero-name">Arikrishnan R</span>
+        <span class="hero-role-line">
+          I build
+          <span id="typed-text" class="typed-text"></span>
+          <span class="typed-cursor">|</span>
+        </span>
+      </h1>
+      <p class="hero-description">
+        AI &amp; Data Science undergraduate crafting intelligent systems, from multi-modal retrieval engines to LLM-powered assistants. I turn complex problems into elegant, scalable software.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="hero-cta">
+          <span>View My Work</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline" id="hero-contact">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="1">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Internships</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="8.49">0</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"><div class="scroll-dot"></div></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ ABOUT SECTION ═══════════════════════ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-up">
+          <p>
+            I'm a B.Tech student in Artificial Intelligence & Data Science at Bannari Amman Institute of Technology,
+            driven by a passion for building software that thinks. My journey blends full-stack development with AI engineering.
+            I don't just build interfaces, I build intelligence into them.
+          </p>
+          <p>
+            From developing multi-modal retrieval systems using CLIP and FAISS, to architecting
+            LLM-powered assistants with production-grade prompt engineering. I thrive at the intersection of
+            software engineering and artificial intelligence.
+          </p>
+          <p>
+            When I'm not coding, I'm exploring the latest in voice AI, RAG pipelines, and agentic systems. I believe
+            the best software doesn't just respond, it understands.
+          </p>
+        </div>
+        <div class="about-info reveal-up">
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c6 3 12 0 12 0v-5"/></svg>
+            </div>
+            <div class="info-details">
+              <span class="info-label">Education</span>
+              <span class="info-value">B.Tech AI & DS</span>
+              <span class="info-sub">Bannari Amman Institute of Technology</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="info-details">
+              <span class="info-label">Focus Areas</span>
+              <span class="info-value">AI Engineering & Full-Stack</span>
+              <span class="info-sub">Python · Flask · LLMs · RAG</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div class="info-details">
+              <span class="info-label">Languages</span>
+              <span class="info-value">English & Tamil</span>
+              <span class="info-sub">Fluent in both</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ SKILLS SECTION ═══════════════════════ -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Tech <span class="gradient-text">Stack</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal-up" data-delay="0">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="95">Python</span>
+            <span class="skill-tag" data-level="80">Java</span>
+            <span class="skill-tag" data-level="85">JavaScript</span>
+            <span class="skill-tag" data-level="90">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="100">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Web Technologies</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">HTML</span>
+            <span class="skill-tag" data-level="85">CSS</span>
+            <span class="skill-tag" data-level="90">Flask</span>
+            <span class="skill-tag" data-level="85">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="200">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.58-3.25 3.93"/><path d="M8 6a4 4 0 0 1 8 0"/><path d="M17 12.5c1.77.77 3 2.55 3 4.5a5 5 0 0 1-10 0"/><path d="M4 17a5 5 0 0 1 3-4.5"/><circle cx="12" cy="17" r="5"/></svg>
+            </div>
+            <h3>AI & Advanced Systems</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">RAG Pipelines</span>
+            <span class="skill-tag" data-level="88">Prompt Engineering</span>
+            <span class="skill-tag" data-level="82">Voice AI</span>
+            <span class="skill-tag" data-level="85">AI Agents</span>
+            <span class="skill-tag" data-level="80">LLMs</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="300">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Core Concepts</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="88">Data Structures & Algorithms</span>
+            <span class="skill-tag" data-level="90">OOP</span>
+            <span class="skill-tag" data-level="85">System Design</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="400">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Tools & Platforms</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">Git</span>
+            <span class="skill-tag" data-level="90">GitHub</span>
+            <span class="skill-tag" data-level="85">Jupyter Notebook</span>
+            <span class="skill-tag" data-level="82">Google Colab</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="500">
+          <div class="skill-category-header">
+            <div class="skill-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="88">MySQL</span>
+            <span class="skill-tag" data-level="85">SQLite</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PROJECTS SECTION ═══════════════════════ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">A selection of systems I've architected and built</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card reveal-up" data-delay="0" id="project-jewellery">
+          <div class="project-header">
+            <div class="project-year">2026</div>
+            <div class="project-links">
+              <a href="https://github.com/Ari2796" class="project-link-icon" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Multi-Modal Jewellery Retrieval</h3>
+            <p class="project-desc">
+              A retrieval system supporting image, text, and voice queries using CLIP &amp; Whisper, powered by FAISS vector similarity search with re-ranking for precision.
+            </p>
+            <ul class="project-highlights">
+              <li>Multi-modal queries (image + text + voice)</li>
+              <li>FAISS vector similarity search</li>
+              <li>Re-ranking &amp; embedding optimization</li>
+              <li>Real-time scalable pipeline</li>
+            </ul>
+          </div>
+          <div class="project-tags">
+            <span>CLIP</span><span>Whisper</span><span>FAISS</span><span>Python</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal-up" data-delay="150" id="project-plant">
+          <div class="project-header">
+            <div class="project-year">2025</div>
+            <div class="project-links">
+              <a href="https://github.com/Ari2796" class="project-link-icon" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Plant Growth Analysis</h3>
+            <p class="project-desc">
+              Full-stack AI application for plant disease detection and species classification using CNN &amp; YOLO object detection, with JSON-structured growth guides.
+            </p>
+            <ul class="project-highlights">
+              <li>CNN + YOLO object detection pipeline</li>
+              <li>Leaf localization &amp; disease prediction</li>
+              <li>Structured lifecycle data retrieval</li>
+              <li>Real-time analysis system</li>
+            </ul>
+          </div>
+          <div class="project-tags">
+            <span>CNN</span><span>YOLO</span><span>Python</span><span>Flask</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal-up" data-delay="300" id="project-loan">
+          <div class="project-header">
+            <div class="project-year">2025</div>
+            <div class="project-links">
+              <a href="https://github.com/Ari2796" class="project-link-icon" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AI Bank Loan Reviewer</h3>
+            <p class="project-desc">
+              LLM-based assistant for analysing loan documents with prompt engineering aligned to regulatory guidelines, featuring refusal mechanisms and compliance outputs.
+            </p>
+            <ul class="project-highlights">
+              <li>LLM-powered document analysis</li>
+              <li>Regulatory compliance constraints</li>
+              <li>Anti-hallucination mechanisms</li>
+              <li>Gradio web interface</li>
+            </ul>
+          </div>
+          <div class="project-tags">
+            <span>LLM</span><span>Prompt Eng.</span><span>Gradio</span><span>Python</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card reveal-up" data-delay="450" id="project-house">
+          <div class="project-header">
+            <div class="project-year">2024</div>
+            <div class="project-links">
+              <a href="https://github.com/Ari2796" class="project-link-icon" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">House Price Estimator</h3>
+            <p class="project-desc">
+              End-to-end price prediction system with Linear Regression on structured datasets, featuring an interactive map for pin-point location-based valuations.
+            </p>
+            <ul class="project-highlights">
+              <li>Linear Regression prediction model</li>
+              <li>Interactive map interface</li>
+              <li>Coordinate-to-neighbourhood conversion</li>
+              <li>End-to-end validation pipeline</li>
+            </ul>
+          </div>
+          <div class="project-tags">
+            <span>ML</span><span>Python</span><span>Maps API</span><span>Flask</span>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ EXPERIENCE SECTION ═══════════════════════ -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Experience &amp; <span class="gradient-text">Education</span></h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Internship -->
+        <div class="timeline-item reveal-up" data-delay="0">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-badge internship">Internship</div>
+            <span class="timeline-date">2025</span>
+            <h3 class="timeline-title">Full Stack Development Intern</h3>
+            <h4 class="timeline-company">Invoking Systems Private Limited</h4>
+            <ul class="timeline-details">
+              <li>Built an AI-powered assistant using Python, Flask &amp; LLaMA 3 for domain-specific query answering</li>
+              <li>Designed backend APIs and integrated LLM-based workflows for context-aware responses</li>
+              <li>Worked with internal knowledge bases for retrieval-augmented generation</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Python</span><span>Flask</span><span>LLaMA 3</span><span>REST APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education 1 -->
+        <div class="timeline-item reveal-up" data-delay="150">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-badge education">Education</div>
+            <span class="timeline-date">2023 — 2027</span>
+            <h3 class="timeline-title">B.Tech in Artificial Intelligence & Data Science</h3>
+            <h4 class="timeline-company">Bannari Amman Institute of Technology</h4>
+            <div class="education-highlight">
+              <span class="cgpa-badge">CGPA: 8.49 / 10.0</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education 2 -->
+        <div class="timeline-item reveal-up" data-delay="300">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-badge education">Education</div>
+            <span class="timeline-date">2021 — 2023</span>
+            <h3 class="timeline-title">Higher Secondary Education</h3>
+            <h4 class="timeline-company">Sathya Saai Higher Secondary School</h4>
+            <div class="education-highlight">
+              <span class="cgpa-badge">Score: 91.3%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CONTACT SECTION ═══════════════════════ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle">I'm currently looking for new opportunities. Whether you have a question or just want to say hi, my inbox is always open.</p>
+      </div>
+
+      <div class="contact-grid reveal-up">
+        <a href="mailto:arikrishnan2709@gmail.com" class="contact-card" id="contact-email">
+          <div class="contact-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+          </div>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">arikrishnan2709@gmail.com</span>
+          <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+
+        <a href="tel:+919787610794" class="contact-card" id="contact-phone">
+          <div class="contact-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">+91 9787610794</span>
+          <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+
+        <a href="https://linkedin.com/in/arikrishnan-r-6495a4327/" class="contact-card" target="_blank" rel="noopener" id="contact-linkedin">
+          <div class="contact-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">arikrishnan-r</span>
+          <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+
+        <a href="https://github.com/Ari2796" class="contact-card" target="_blank" rel="noopener" id="contact-github">
+          <div class="contact-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </div>
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">Ari2796</span>
+          <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer id="footer">
+    <div class="container footer-content">
+      <p class="footer-text">
+        <span class="footer-code">&lt;</span> Designed &amp; Crafted by <strong>Arikrishnan R</strong> <span class="footer-code">/&gt;</span>
+
+      </p>
+      
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

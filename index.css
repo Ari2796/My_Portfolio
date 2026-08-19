@@ -871,6 +871,19 @@ img {
   border-radius: 6px;
 }
 
+.projects-cta {
+  text-align: center;
+  margin-top: 48px;
+  display: flex;
+  justify-content: center;
+}
+
+.projects-cta .btn {
+  padding: 14px 28px;
+  font-size: 0.95rem;
+  gap: 12px;
+}
+
 /* ═══════════════════════════════════════════════════════════════
    EXPERIENCE / TIMELINE
    ═══════════════════════════════════════════════════════════════ */
